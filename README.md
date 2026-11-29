@@ -1,58 +1,92 @@
-# Hi, I'm Narendra Borhade 👋
+<div align="center">
 
-**Full-stack developer building web apps and practical security tools.** Based in Pune, India.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1200&color=00F7FF&center=true&vCenter=true&width=760&lines=NARENDRA+BORHADE;FULL-STACK+DEVELOPER;SECURITY+TOOL+BUILDER">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1200&color=00F7FF&center=true&vCenter=true&width=760&lines=NARENDRA+BORHADE" alt="Narendra Borhade">
+</picture>
 
-I enjoy turning ideas into useful products, exploring defensive security, and learning by building. I also love anime.
+**`[ SYSTEMS ]`** Full-stack development · Defensive security · Digital products
 
-[Portfolio](https://narendraborhade-creator.github.io/Narendra-Portfolio/) · [Aegis](https://www.aegisscans.dev/) · [GitHub](https://github.com/narendraborhade-creator)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=050914)](https://narendraborhade-creator.github.io/Narendra-Portfolio/)
+[![Aegis](https://img.shields.io/badge/AEGIS-FF2BD6?style=for-the-badge&logo=firefox&logoColor=050914)](https://www.aegisscans.dev/)
+[![GitHub](https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/narendraborhade-creator)
 
-## What I'm working with
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="neon network">
 
-- **Languages:** TypeScript, JavaScript, Python, HTML/CSS
-- **Web:** React, Next.js, Node.js
-- **Security projects:** network monitoring, secure-coding review, phishing awareness, and SOC workflows
-- **Tools:** Git, GitHub, Linux
+</div>
 
-## Featured projects
+```text
+┌─[ narendra@pune ]─[ ~/operator ]
+│
+├─status   : ONLINE
+├─focus    : secure systems + useful web products
+├─location : Pune, India
+└─mission  : ship, learn, improve
+```
 
-### [Anime-Watcher](https://github.com/narendraborhade-creator/Anime-Watcher) · [Open the app](https://narendraborhade-creator.github.io/Anime-Watcher/)
-A Next.js anime discovery and watching app with Sub/Dub modes, a watchlist, and AniList data with Kitsu and Jikan fallbacks.
+## `> system.load(stack)`
 
-### [SOC Analyst Browser](https://github.com/narendraborhade-creator/soc-browser)
-An Electron browser for SOC triage with isolated investigation cases, IOC enrichment, encrypted case history, and Splunk export.
-
-### [Aegis 3D Safe Browser v2.1.0](https://github.com/narendraborhade-creator/Ageis-scanner/releases/tag/v2.1.0)
-The latest release adds a SOC analyst toolkit, a native Chromium desktop app, and private sessions. [Visit Aegis](https://www.aegisscans.dev/).
-
-### [Manga.for-me](https://github.com/narendraborhade-creator/Manga.for-me) · [Open the app](https://narendraborhade-creator.github.io/Manga.for-me/)
-A manga and manhwa discovery and reading project.
-
-## Security projects
-
-Built during the CodeAlpha Cyber Security Internship:
-
-- [Network IDS](https://github.com/narendraborhade-creator/CodeAlpha_NetworkIDS) — Suricata rules, alert monitoring, and a SOC dashboard.
-- [Secure Coding Review](https://github.com/narendraborhade-creator/CodeAlpha_SecureCodingReview) — Python AST-based checks and remediation verification.
-- [Phishing Awareness Training](https://github.com/narendraborhade-creator/CodeAlpha_PhishingAwarenessTraining) — Interactive, self-contained awareness lessons.
-- [Basic Network Sniffer](https://github.com/narendraborhade-creator/CodeAlpha_BasicNetworkSniffer) — Packet analysis with offline PCAP and simulation modes.
-
-> Security tools and techniques are for learning and authorized environments only.
-
-## GitHub at a glance
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=narendraborhade-creator&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendraborhade-creator&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" alt="Languages" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,electron&theme=dark" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Tools" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=narendraborhade-creator&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</p>
+```text
+[LANG]  TypeScript  │  JavaScript  │  Python  │  HTML / CSS
+[WEB]   React       │  Next.js     │  Node.js  │  Electron
+[SEC]   IDS         │  SOC workflows  │  Secure review  │  Threat awareness
+```
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=narendraborhade-creator&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
+## `> active_projects --featured`
 
----
+| PROJECT | DESCRIPTION | ACCESS |
+|:--|:--|:--|
+| **ANIME-WATCHER** | Next.js anime discovery app with Sub/Dub modes, watchlists, AniList data, and fallback APIs. | [REPO](https://github.com/narendraborhade-creator/Anime-Watcher) · [LIVE](https://narendraborhade-creator.github.io/Anime-Watcher/) |
+| **SOC ANALYST BROWSER** | Electron-based SOC triage environment with isolated cases, IOC enrichment, encrypted history, and Splunk export. | [REPO](https://github.com/narendraborhade-creator/soc-browser) |
+| **AEGIS SAFE BROWSER** | Chromium desktop security toolkit with SOC tools and private browsing sessions. | [REPO](https://github.com/narendraborhade-creator/Ageis-scanner) · [LIVE](https://www.aegisscans.dev/) |
+| **MANGA.FOR-ME** | Manga and manhwa discovery and reading project. | [REPO](https://github.com/narendraborhade-creator/Manga.for-me) · [LIVE](https://narendraborhade-creator.github.io/Manga.for-me/) |
 
-*Always building, learning, and improving.*
+## `> execute --cybersecurity`
+
+<table>
+  <tr>
+    <td><b>NETWORK IDS</b><br><sub>Suricata rules, alerts, SOC dashboard</sub><br><a href="https://github.com/narendraborhade-creator/CodeAlpha_NetworkIDS">OPEN TERMINAL →</a></td>
+    <td><b>SECURE REVIEW</b><br><sub>Python AST checks and verification</sub><br><a href="https://github.com/narendraborhade-creator/CodeAlpha_SecureCodingReview">OPEN TERMINAL →</a></td>
+  </tr>
+  <tr>
+    <td><b>PHISHING LAB</b><br><sub>Interactive security awareness lessons</sub><br><a href="https://github.com/narendraborhade-creator/CodeAlpha_PhishingAwarenessTraining">OPEN TERMINAL →</a></td>
+    <td><b>PACKET SNIFFER</b><br><sub>Offline PCAP and simulation analysis</sub><br><a href="https://github.com/narendraborhade-creator/CodeAlpha_BasicNetworkSniffer">OPEN TERMINAL →</a></td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> **AUTHORIZED USE ONLY** — Security tools and techniques are for learning and controlled environments.
+
+## `> telemetry.git --all`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=narendraborhade-creator&show_icons=true&theme=radical&hide_border=true&title_color=00F7FF&icon_color=FF2BD6&text_color=E6E6FA" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendraborhade-creator&layout=compact&theme=radical&hide_border=true&title_color=00F7FF&text_color=E6E6FA" alt="Most used programming languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=narendraborhade-creator&theme=react-dark&hide_border=true&area=true&custom_title=CONTRIBUTION%20SIGNAL" alt="GitHub contribution activity graph" />
+
+<img src="https://streak-stats.demolab.com?user=narendraborhade-creator&theme=radical&hide_border=true&ring=00F7FF&fire=FF2BD6&currStreakLabel=00F7FF" alt="GitHub contribution streak" />
+
+</div>
+
+```diff
++ BUILDING
++ LEARNING
++ IMPROVING
+- STANDING STILL
+```
+
+<div align="right">
+
+**`[ END OF TRANSMISSION ]`**
+
+</div>
